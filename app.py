@@ -8,6 +8,7 @@ from google import genai
 from sentence_transformers import SentenceTransformer
 
 # to use: streamlit run app.py
+# to stop: ctrl + c
 
 
 # Allow app.py to import files from the src folder.
