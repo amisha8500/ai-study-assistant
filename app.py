@@ -7,6 +7,8 @@ from dotenv import load_dotenv
 from google import genai
 from sentence_transformers import SentenceTransformer
 
+# to use: streamlit run app.py
+
 
 # Allow app.py to import files from the src folder.
 PROJECT_DIR = Path(__file__).resolve().parent
