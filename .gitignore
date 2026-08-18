@@ -1,0 +1,14 @@
+# Mac system files
+.DS_Store
+
+# Private course documents
+data/raw/
+
+# API keys
+.env
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
